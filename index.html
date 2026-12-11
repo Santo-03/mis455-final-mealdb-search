@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meal Finder</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -14,7 +15,7 @@
         <form id="searchForm" class="search-box">
             <label for="searchBox">Meal name</label>
             <input type="search" id="searchBox" name="meal" placeholder="Enter meal name" required>
-            <label for="resultLimit">How many results should be displayed?</label>
+            <label for="resultLimit">How many results to show?</label>
             <input type="number" id="resultLimit" name="limit" min="1" step="1" value="2" required>
             <button type="submit">Search</button>
         </form>
@@ -23,11 +24,13 @@
             <h2 id="resultsHeading">Meal Results</h2>
             <p id="searchStatus" role="status"></p>
             <div id="displayArea"></div>
+            <button id="showAll" type="button" hidden>SHOW ALL</button>
         </section>
     </main>
 
     <footer>
-        <p>MIS455 · Web Applications and Internet</p>
+        <p>MIS455 · Web Applications &amp; Internet · <a href="https://www.themealdb.com/">Recipes from TheMealDB</a></p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
